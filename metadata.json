@@ -1,0 +1,6 @@
+{
+  "name": "Office AI",
+  "description": "Dashboard Owner, Office Pusat (Live 2D/3D Office AI), Live Chat Grup koordinasi proyek, Agen AI spesialis, dan Neural Network operasional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
